@@ -21,6 +21,7 @@
                         <button type="submit" class="btn btn-primary">Login</button>
                     </div>
                 </form>
+                <br>
                 <form action="./registro.php" method="POST" id="formProducto">
                     <div class="d-grid">
                         <button type="submit" class="btn btn-secondary">Registrate</button>

@@ -18,39 +18,26 @@
 
             <div class="btns_col">
                 <form action="../validations/php/validation_register.php" method="POST">
-                <label for="username">Username:</label>
-                <input type="text" id="username" name="username" required onblur="validarUsername()">
-                <p id=username-error></p>
-                <br><br>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required onblur="validarEmail()">
-                <p id=email-error></p>
-                <br><br>
-                <label for="password">Contraseña:</label>
-                <input type="password" id="password" name="password" required onblur="validarPassword()">
-                <p id=password-error></p>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required onblur="validarUsername()">
+                    <p id=username-error></p>
+                    <br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required onblur="validarEmail()">
+                    <p id=email-error></p>
+                    <br><br>
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" name="password" required onblur="validarPassword()">
+                    <p id=password-error></p>
 
-                <label for="confirma_password">Confirmar Contraseña:</label>
-                <input type="password" id="confirm" name="confirma_password" required onblur="validarConfirmar()">
-                <p id=confirm-error></p>
-                <br><br>
-                 <div class="d-grid mb-3">
-                    <button type="submit" name="register" class="btn btn-primary">Registrarse</button>
-                </div>
-                </form>
-            </div>
-
-
-            <div class="btns_col">
-                <!-- <h3 class="mb-4 text-center">Bienvenido</h3> -->
-                <form action="./login.php" method="POST" id="formProducto">
+                    <label for="confirma_password">Confirmar Contraseña:</label>
+                    <input type="password" id="confirm" name="confirma_password" required onblur="validarConfirmar()">
+                    <p id=confirm-error></p>
+                    <br><br>
                     <div class="d-grid mb-3">
-                        <button type="submit" class="btn btn-primary">Login</button>
-                    </div>
-                </form>
-                <form action="./registro.php" method="POST" id="formProducto">
-                    <div class="d-grid">
-                        <button type="submit" class="btn btn-secondary">Registrate</button>
+                        <button type="submit" name="register" class="btn btn-primary">Registrarse</button>
+                        <br>
+                         <a href="./index.php" class="btn btn-secondary">Volver</a>
                     </div>
                 </form>
             </div>

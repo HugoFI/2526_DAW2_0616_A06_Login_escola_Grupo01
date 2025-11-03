@@ -32,22 +32,11 @@
                     <br><br>
                     <div class="d-grid mb-3">
                         <button type="submit" name="login" class="btn btn-primary">Login</button>
-                    </div>
+                        <br>
+                        <a href="./index.php" class="btn btn-secondary">Volver</a>
                 </form>
             </div>
 
-<!--       <div class="btns_col">
-                <form action="./login.php" method="POST" id="formProducto">
-                    <div class="d-grid mb-3">
-                        <button type="submit" class="btn btn-primary">Login</button>
-                    </div>
-                </form>
-                <form action="./registro.php" method="POST" id="formProducto">
-                    <div class="d-grid">
-                        <button type="submit" class="btn btn-secondary">Registrate</button>
-                    </div>
-                </form>
-            </div> -->
         </div>
     </div>
 </body>
